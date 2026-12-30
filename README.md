@@ -4,6 +4,8 @@ Walk reconstructed 3D streets of eight ancient civilizations (Egypt, Mesopotamia
 with daily life, inventions, architecture, trade, languages, beliefs, a comparative timeline and a number converter.
 Chinese, English or both. Phone first, installable.
 
+Open it: https://yct4792-cpu.github.io/ancient-worlds-360/ (the top `index.html` sends you to `docs/`).
+
 - `dist/ancient-worlds-360.html`: everything in one file (this is what is published).
 - `docs/`: the same page as an installable phone app (GitHub Pages can serve this folder).
 - `data/civs.js`, `data/timeline.js`, `data/compare.js`: all text. `src/3d/scenes/*.js`: one street each, with its stops.

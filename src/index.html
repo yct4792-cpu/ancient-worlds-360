@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>古文明 360 · Ancient Worlds 360</title>
+<meta name="claude:search" content="3D走进古埃及等八大古文明的复原街道，中英文：城市、日常生活、发明、建筑、贸易、语言、信仰和时间线对比。Walk reconstructed 3D streets of ancient Egypt, Mesopotamia, Greece, Rome, China, the Indus, Maya and Inca.">
+<style>/*CSS*/</style>
+</head>
+<body>
+<header id="top">
+  <a class="brand" href="#home"><span class="logo" id="logo">🏺</span><span><b>古文明 360</b><small>Ancient Worlds 3D</small></span></a>
+  <div id="langs" role="group" aria-label="语言 Language"><button type="button" data-lang="zh">中</button><button type="button" data-lang="bi">中+EN</button><button type="button" data-lang="en">EN</button></div>
+  <button id="btnTheme" class="hbtn" type="button" aria-label="深色 / 浅色 Dark or light">◐</button>
+</header>
+<main id="view"><p class="loading">正在载入… Loading…</p></main>
+<section id="walk" hidden aria-labelledby="wName">
+  <div class="whead">
+    <button type="button" id="wClose" aria-label="返回 Back">‹</button>
+    <h2 id="wName"></h2>
+    <button type="button" id="wPrev" aria-label="上一个 Previous">◀</button>
+    <button type="button" id="wNext" aria-label="下一个 Next">▶</button>
+  </div>
+  <div class="wmain">
+    <div class="stage" id="wStage">
+      <div class="modes"><button type="button" id="wTour" aria-pressed="false"></button><button type="button" id="wBird" aria-pressed="false"></button></div>
+      <div class="pad" id="wPad">
+        <button type="button" data-turn="1" aria-label="左转 Turn left">↺</button>
+        <button type="button" data-move="1" aria-label="向前走 Forward">▲</button>
+        <button type="button" data-move="-1" aria-label="后退 Back">▼</button>
+        <button type="button" data-turn="-1" aria-label="右转 Turn right">↻</button>
+      </div>
+      <p class="hint" id="wHint"></p>
+    </div>
+    <div class="winfo" id="wInfo"></div>
+  </div>
+</section>
+<nav id="nav" aria-label="Main">
+  <a href="#home" data-r="home"><i>🏠</i><span data-zh="首页" data-en="Home">首页</span></a>
+  <a href="#streets" data-r="streets"><i>🚶</i><span data-zh="走街" data-en="Streets">走街</span></a>
+  <a href="#civs" data-r="civs"><i>🏛️</i><span data-zh="文明" data-en="Civs">文明</span></a>
+  <a href="#time" data-r="time"><i>⏳</i><span data-zh="时间线" data-en="Timeline">时间线</span></a>
+  <a href="#compare" data-r="compare"><i>⚖️</i><span data-zh="比较" data-en="Compare">比较</span></a>
+</nav>
+<script>/*DATA*/</script>
+<script>/*APP*/</script>
+</body>
+</html>
